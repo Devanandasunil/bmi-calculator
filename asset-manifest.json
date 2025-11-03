@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bmi-calculator/static/css/main.3b71cc2a.css",
+    "main.js": "/bmi-calculator/static/js/main.a9942daa.js",
+    "index.html": "/bmi-calculator/index.html",
+    "main.3b71cc2a.css.map": "/bmi-calculator/static/css/main.3b71cc2a.css.map",
+    "main.a9942daa.js.map": "/bmi-calculator/static/js/main.a9942daa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.a9942daa.js"
+  ]
+}
